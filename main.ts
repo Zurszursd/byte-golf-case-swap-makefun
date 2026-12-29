@@ -1,0 +1,1 @@
+const fs=require("fs");let f=fs.readdirSync("/input")[0],b=fs.readFileSync("/input/"+f);for(let i=0;i<b.length;i++){let c=b[i];if(c>64&&c<91||c>96&&c<123)b[i]=c^32}fs.writeFileSync("/output/"+f.replace(/\.in$/,\".out\"),b)
